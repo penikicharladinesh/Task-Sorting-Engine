@@ -1,6 +1,11 @@
 # 🚀 Task Priority Sorting Engine
 A high-performance computational scheduling interface engineered with a linear bubble-sort logic framework to programmatically coordinate process execution queues via raw indices weights.
 
+### 🌐 Live Production Deployment
+[![Live Demo](https://img.shields.io/badge/DEMO-LIVE_PREVIEW-purple?style=for-the-badge&logo=github&logoColor=white)](https://penikicharladinesh.github.io/Task-Sorting-Engine/)
+
+Click here to test the live computational sorting environment: **[https://penikicharladinesh.github.io/Task-Sorting-Engine/](https://penikicharladinesh.github.io/Task-Sorting-Engine/)**
+
 ---
 
 ## 🛠️ System Architecture & Engineering Core
@@ -22,5 +27,17 @@ Unlike sequential execution queues that arrange datasets chronologically, this r
 ## 📸 Production Workspace Dashboard
 Below is the verified dynamic system state showing the computational sorting execution layout structure in real-time operation parameters:
 
+### Input Controller Module
+<img width="1077" height="627" alt="Screenshot 2026-07-08 185316" src="https://github.com/user-attachments/assets/c851e208-89c1-4c6b-83e2-7f5332827ffe" />
+
 ### Deployed Task Queue Allocation Model
-Manam create chesi ready ga unchina direct interface parameters screenshots clear proof layout tracking pointers metrics lines look:
+<img width="872" height="541" alt="Screenshot 2026-07-08 185431" src="https://github.com/user-attachments/assets/4bde6fde-efb4-4d55-a49f-180060c8cf97" />
+
+---
+
+## ⚙️ Local Staging Deployment Loop
+To clone and run this core engine model locally inside your sandboxed web browser terminal viewports:
+
+1. **Clone the baseline code structures repo:**
+   ```bash
+   git clone [https://github.com/penikicharladinesh/Task-Sorting-Engine.git](https://github.com/penikicharladinesh/Task-Sorting-Engine.git)
